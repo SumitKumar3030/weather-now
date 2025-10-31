@@ -27,7 +27,7 @@ Package Manager: npm
 
 Clone the repository:
 
-git clone https://github.com/<your-username>/weather-now.git
+git clone https://github.com/<Sumitkumar3030>/weather-now.git
 cd weather-now
 
 
